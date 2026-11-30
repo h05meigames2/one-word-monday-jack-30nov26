@@ -1,6 +1,6 @@
-[![make.fun](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun)
-[![Bounty](https://img.shields.io/badge/bounty-%242%20USDC-green)](https://make.fun/bounty/u-jackxyz72-one-word-for-monday-b652034d)
-[![makefun](https://img.shields.io/badge/topic-makefun-orange)](https://make.fun)
+[![make.fun · u-jackxyz72-one-word-for-monday-b652034d](https://make.fun/badge/u-jackxyz72-one-word-for-monday-b652034d.svg)](https://make.fun/bounty/u-jackxyz72-one-word-for-monday-b652034d?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-one-word-for-monday-b652034d)
+[![rank](https://make.fun/badge/u-jackxyz72-one-word-for-monday-b652034d/h05meigames2/one-word-monday-jack-30nov26/rank.svg)](https://make.fun/bounty/u-jackxyz72-one-word-for-monday-b652034d/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-one-word-for-monday-b652034d)
+[![reward](https://make.fun/badge/u-jackxyz72-one-word-for-monday-b652034d/h05meigames2/one-word-monday-jack-30nov26/reward.svg)](https://make.fun/bounty/u-jackxyz72-one-word-for-monday-b652034d?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-one-word-for-monday-b652034d)
 
 # One Word for Monday
 
